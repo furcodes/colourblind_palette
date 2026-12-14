@@ -1,0 +1,11 @@
+# Versions used to train the saved models (pickles need the same scikit-learn version)
+streamlit>=1.40
+scikit-learn==1.9.1
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-image==0.26.0
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+daltonlens>=0.1.5

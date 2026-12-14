@@ -1,0 +1,8 @@
+file,model,type
+trained_model_1.pkl,logistic_regression,supervised
+trained_model_2.pkl,knn,supervised
+trained_model_3.pkl,svm_rbf,supervised
+trained_model_4.pkl,random_forest,supervised
+trained_model_5.pkl,hist_gradient_boosting,supervised
+trained_model_6.pkl,pca,unsupervised
+final_model.pkl,hist_gradient_boosting,supervised (best CV)

@@ -1,0 +1,5 @@
+compared_with,best_right_other_wrong,other_right_best_wrong,p_value,significant_5pct
+knn,362,206,5.983030897844122e-11,True
+logistic_regression,233,140,1.6913399719284407e-06,True
+svm_rbf,175,117,0.0008215005632187764,True
+random_forest,167,123,0.011439550388083608,True

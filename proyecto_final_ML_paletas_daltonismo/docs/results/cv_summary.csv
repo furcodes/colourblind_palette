@@ -1,0 +1,6 @@
+model_id,model,type,feature_set,cv_f1_macro_mean,cv_f1_macro_std,cv_accuracy_mean,train_f1_macro_mean,n_candidates,search_seconds,best_params
+5,hist_gradient_boosting,supervised,all,0.6342048815221705,0.006357061405146275,0.6353230209281164,1.0,12,120.2,"{'features__feature_set': 'all', 'model__learning_rate': 0.1, 'model__max_depth': None}"
+4,random_forest,supervised,all,0.6052421071202553,0.015610839451535066,0.6073561823880296,1.0,24,128.9,"{'features__feature_set': 'all', 'model__max_depth': None, 'model__max_features': 0.3, 'model__min_samples_leaf': 1}"
+3,svm_rbf,supervised,all,0.5977342507086754,0.021448014276808983,0.5984571832979476,0.8845026461646583,18,31.0,"{'features__feature_set': 'all', 'model__estimator__C': 1, 'model__estimator__gamma': 0.01}"
+1,logistic_regression,supervised,all,0.5753613063029714,0.019373843504098785,0.5762410271964412,0.652507457306011,12,4.1,"{'features__feature_set': 'all', 'model__C': 0.1}"
+2,knn,supervised,lab,0.5347620591975255,0.031060321403024463,0.5362147406733394,1.0,18,2.6,"{'features__feature_set': 'lab', 'model__n_neighbors': 5, 'model__weights': 'distance'}"

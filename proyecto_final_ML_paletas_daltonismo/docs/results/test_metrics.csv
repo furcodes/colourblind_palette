@@ -1,0 +1,2 @@
+model,n_test,accuracy,accuracy_ci95_low,accuracy_ci95_high,balanced_accuracy,f1_macro,f1_macro_ci95_low,f1_macro_ci95_high,chance_level
+hist_gradient_boosting,394,0.6802030456852792,0.6345177664974619,0.7259517766497458,0.6802721088435374,0.6758852332164607,0.6291291494370866,0.7214260677639083,0.25
