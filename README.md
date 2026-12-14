@@ -89,6 +89,7 @@ streamlit run app_streamlit/app.py
 The saved models need **scikit-learn 1.9.1**. With another version, rerun `src/training.py`.
 
 ## Streamlit demo
+[Live Streamlit App demo](https://appapp-dfwipa4kzzatbsyzr4sv4c.streamlit.app/)
 
 Enter 4 colours as RGB, or pick an example or random palette. The app shows:
 - the palette with RGB and hex codes;
